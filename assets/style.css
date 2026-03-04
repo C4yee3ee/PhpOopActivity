@@ -1,0 +1,71 @@
+body {
+  background: #f4f6f9;
+  color: #333;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Navbar */
+
+.navbar {
+  border-bottom: none;
+}
+
+/* Cards */
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Tables */
+
+.table {
+  background: white;
+}
+
+.table thead {
+  background: #2c7be5;
+  color: white;
+}
+
+.table tbody tr:hover {
+  background: #eef3ff;
+}
+
+/* Buttons */
+
+.btn {
+  border-radius: 8px;
+  padding: 6px 14px;
+}
+
+.btn-primary {
+  background: #2c7be5;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #1a5fd0;
+}
+
+.btn-danger {
+  background: #e63757;
+  border: none;
+}
+
+.btn-warning {
+  background: #f6c343;
+  border: none;
+}
+
+/* Forms */
+
+.form-control {
+  border-radius: 8px;
+}
+
+.form-control:focus {
+  border-color: #2c7be5;
+  box-shadow: 0 0 0 0.2rem rgba(44, 123, 229, 0.15);
+}
